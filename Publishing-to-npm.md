@@ -20,7 +20,7 @@ For patch releases, where only the `Z` in `X.Y.Z` changes, choose `Z` as `max(cu
         $ git commit -m "package-name X.Y.X"
         $ git push
 
- 1. [Draft a new release](https://github.com/projectfluent/fluent.js/releases/new) on GitHub.
+ 1. [Draft a new release](https://github.com/projectfluent/fluent-web/releases/new) on GitHub.
 
     - Use `package-name@X.Y.Z` for the tag name.
     - Use `package-name X.Y.Z` for the release title.
